@@ -4,7 +4,8 @@
 pip install pyquery
 ```
 按照别人的代码练习一下：
-## 通过字符串加载
+## 三种HTML加载方式
+###  通过字符串加载
 ```python
 from pyquery import PyQuery as pq
 html='''
@@ -30,4 +31,17 @@ print(doc("li"))
          <li class="item-1 active"><a href="link4.html">fourth item</a></li>
          <li class="item-0"><a href="link5.html">fifth item</a></li>
 ```
-## 通过URL加载
+### 通过URL加载
+```python
+from pyquery import PyQuery as pq
+
+doc = pq(url="https://www.baidu.com/")
+print(doc)
+```
+### 通过文件加载
+```python
+from pyquery import PyQuery as pq
+
+doc = pq(filename="test.html")
+print(doc)
+```
