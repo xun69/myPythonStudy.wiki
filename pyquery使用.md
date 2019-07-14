@@ -1,4 +1,7 @@
 # pyquery使用
+学习Python基础爬虫的路上，遇到了正则表达式，但是貌似pyquery这种工具才是人用的。
+> pyquery 是对 jQuery 的Python实现，比起使用正则，要方便得多
+
 首先当然是安装
 ```shell
 pip install pyquery
