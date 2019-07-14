@@ -45,3 +45,34 @@ from pyquery import PyQuery as pq
 doc = pq(filename="test.html")
 print(doc)
 ```
+## 遍历输出元素的文本
+test.html:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li>1212</li>
+        <li>22</li>
+        <li>33</li>
+        <li>44</li>
+        <li>55</li>
+    </ul>
+</body>
+</html>
+```
+py脚本
+```python
+from pyquery import PyQuery as pq
+
+doc = pq(filename="test.html")
+lis = doc("ul>li").items()
+for li in lis:
+    print(li.text())
+```
